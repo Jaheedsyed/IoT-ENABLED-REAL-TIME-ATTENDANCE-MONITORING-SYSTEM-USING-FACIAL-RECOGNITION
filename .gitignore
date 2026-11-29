@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*service-account*.json
+firebase-adminsdk-*.json
+credentials*.json
+
+# Biometric data, trained models and attendance records
+/data/
+dataset/
+trainer/
+attendance_logs/
+*.yml
+*.yaml
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
